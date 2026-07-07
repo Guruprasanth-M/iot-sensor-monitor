@@ -1,0 +1,11 @@
+{
+  "sensor_type": "sim",
+  "interval_seconds": 5,
+  "mqtt": {
+    "host": "",
+    "port": 1883,
+    "topic": "sensors/dht22",
+    "username": "",
+    "password": ""
+  }
+}
