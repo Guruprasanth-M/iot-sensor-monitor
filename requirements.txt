@@ -1,0 +1,7 @@
+# Core runtime deps. The simulator + stdout publisher need none of these,
+# so the project runs out of the box; install these for real hardware/broker.
+paho-mqtt>=1.6,<3        # MQTT broker client
+# adafruit-circuitpython-dht>=3.7   # uncomment on a Raspberry Pi for real DHT22
+
+# Dev / test
+pytest>=7.0
